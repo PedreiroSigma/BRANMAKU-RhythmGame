@@ -1,4 +1,4 @@
-# BRANMAKU-RythmGame
+# BRANMAKU-RhythmGame
 Thanks for downloading my game! It’s a rhythm game mixed with a bullet hell—you can upload your own music and play a level featuring that track.
 
 # Instructions for a proper setup:
